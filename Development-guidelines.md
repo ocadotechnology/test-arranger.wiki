@@ -1,4 +1,4 @@
-h1 Branching and tagging
+# Branching and tagging
 
 There are two lines of development, one for java 8 and one for java 17.
 
